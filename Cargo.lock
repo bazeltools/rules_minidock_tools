@@ -234,6 +234,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "console"
+version = "0.16.7"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c6d7d7104419e9f286686dbf55e39bcd6671b36c3e3d65eab354be7941b0d03e"
+dependencies = [
+ "encode_unicode",
+ "libc",
+ "unicode-width 0.2.1",
+ "windows-link",
+]
+
+[[package]]
 name = "core-foundation"
 version = "0.9.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -578,7 +590,7 @@ name = "indicatif"
 version = "0.17.0-rc.10"
 source = "git+https://github.com/console-rs/indicatif.git?rev=2ca9d019fbb4b0aed11bfad984daef064998f5ef#2ca9d019fbb4b0aed11bfad984daef064998f5ef"
 dependencies = [
- "console",
+ "console 0.15.11",
  "number_prefix",
  "unicode-width 0.1.14",
 ]
@@ -831,7 +843,7 @@ dependencies = [
  "base64",
  "bytes",
  "clap",
- "console",
+ "console 0.16.7",
  "flate2",
  "futures",
  "futures-core",
